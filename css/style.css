@@ -103,6 +103,7 @@ section {
   padding: 100px 3rem;
   max-width: 1000px;
   margin: 0 auto;
+  transition: filter 0.3s;
 }
 
 .section-label {
@@ -523,6 +524,59 @@ h2 {
   text-transform: uppercase;
 }
 
+
+
+
+#cursor-tooltip {
+  position: fixed;
+  pointer-events: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #0a0a0a;
+  background: var(--accent);
+  padding: 0.3rem 0.75rem;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 9999;
+  white-space: nowrap;
+  transform: translate(12px, 12px);
+}
+
+#cursor-tooltip.visible {
+  opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---- CERT VIEW BUTTON ---- */
+.cert-card {
+  cursor: pointer;
+}
+
+.cert-hint {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  transition: color 0.2s;
+}
+
+.cert-card:hover .cert-hint {
+  color: var(--accent);
+}
+
 /* ---- CONTACT ---- */
 .contact-intro {
   color: var(--text-dim);
@@ -583,6 +637,7 @@ footer {
   border-top: 1px solid var(--border);
   color: var(--text-muted);
   font-size: 0.85rem;
+  transition: filter 0.3s;
 }
 
 .footer-sub {
@@ -591,6 +646,89 @@ footer {
   color: #333;
   margin-top: 0.4rem;
   font-style: italic;
+}
+
+/* ---- LIGHTBOX ---- */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  cursor: pointer;
+}
+
+.lightbox-container {
+  position: relative;
+  z-index: 1000;
+  width: 90vw;
+  max-width: 860px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.lightbox-close {
+  align-self: flex-end;
+  margin-bottom: 0.75rem;
+  background: transparent;
+  border: 1px solid var(--text-muted);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.lightbox-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.lightbox-content {
+  width: 100%;
+  max-height: 85vh;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.lightbox-content iframe {
+  width: 100%;
+  height: 80vh;
+  border: none;
+  display: block;
+}
+
+/* ---- BLUR WHEN LIGHTBOX IS OPEN ---- */
+body.lightbox-open nav,
+body.lightbox-open section,
+body.lightbox-open footer {
+  filter: blur(5px);
+  transition: filter 0.3s;
 }
 
 /* ---- RESPONSIVE ---- */

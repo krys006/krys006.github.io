@@ -189,45 +189,54 @@
   </section>
 
   <!-- CERTIFICATIONS -->
-  <section id="certifications">
-    <div class="section-label">05 / certificates</div>
-    <h2>Certificates & Training</h2>
-    <p class="section-note">Webinars and professional development events I've participated in.</p>
+<section id="certifications">
+  <div class="section-label">05 / certificates</div>
+  <h2>Certificates & Training</h2>
+  <p class="section-note">Webinars and professional development events I've participated in.</p>
 
-    <div class="cert-list">
+  <div class="cert-list">
 
-      <div class="cert-card">
-        <div class="cert-icon">◈</div>
-        <div class="cert-content">
-          <h4>"Blockchain is not just Crypto"</h4>
-          <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP) & ICpEP-SE</p>
-          <p class="cert-detail">In collaboration with ICpEP-KSA and ICpEP-Singapore Chapters</p>
-          <span class="cert-type">International Online Webinar</span>
-        </div>
+    <div class="cert-card" data-cert="assets/certificates/blockchain.png" data-type="image">
+      <div class="cert-icon">◈</div>
+      <div class="cert-content">
+        <h4>"Blockchain is not just Crypto"</h4>
+        <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP) & ICpEP-SE</p>
+        <p class="cert-detail">In collaboration with ICpEP-KSA and ICpEP-Singapore Chapters</p>
+        <span class="cert-type">International Online Webinar</span>
       </div>
-
-      <div class="cert-card">
-        <div class="cert-icon">◈</div>
-        <div class="cert-content">
-          <h4>"Enterprise Cybersecurity Resilience: Harnessing Segmented Networks and Multi-layered Defense"</h4>
-          <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP), Qatar Chapter</p>
-          <p class="cert-detail">Theme: Empowering Computer Engineers & IT Professionals in Qatar through Innovation, Learning, and Community</p>
-          <span class="cert-type">2nd Webinar Session</span>
-        </div>
-      </div>
-
-      <div class="cert-card">
-        <div class="cert-icon">◈</div>
-        <div class="cert-content">
-          <h4>"Next-Gen Computer Engineers: Empowering Future Innovators Through the Digital Economy and ICT Development Plan"</h4>
-          <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP) & ICpEP-SE</p>
-          <p class="cert-detail">In collaboration with ICpEP-KSA and ICpEP-Singapore Chapters</p>
-          <span class="cert-type">International Online Webinar</span>
-        </div>
-      </div>
-
     </div>
-  </section>
+
+    <div class="cert-card" data-cert="assets/certificates/cyber.png" data-type="image">
+      <div class="cert-icon">◈</div>
+      <div class="cert-content">
+        <h4>"Enterprise Cybersecurity Resilience: Harnessing Segmented Networks and Multi-layered Defense"</h4>
+        <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP), Qatar Chapter</p>
+        <p class="cert-detail">Theme: Empowering Computer Engineers & IT Professionals in Qatar through Innovation, Learning, and Community</p>
+        <span class="cert-type">2nd Webinar Session</span>
+      </div>
+    </div>
+
+    <div class="cert-card" data-cert="assets/certificates/nextgen.png" data-type="image">
+      <div class="cert-icon">◈</div>
+      <div class="cert-content">
+        <h4>"Next-Gen Computer Engineers: Empowering Future Innovators Through the Digital Economy and ICT Development Plan"</h4>
+        <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP) & ICpEP-SE</p>
+        <p class="cert-detail">In collaboration with ICpEP-KSA and ICpEP-Singapore Chapters</p>
+        <span class="cert-type">International Online Webinar</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+  <div class="lightbox-overlay"></div>
+  <div class="lightbox-container">
+    <button class="lightbox-close">✕</button>
+    <div class="lightbox-content" id="lightbox-content"></div>
+  </div>
+</div>
 
   <!-- CONTACT -->
   <section id="contact">
@@ -266,7 +275,9 @@
     <p>Built by Krystal Camille Besana <span class="dot">·</span> 2026</p>
     <p class="footer-sub">Fueled by coffee. Powered by curiosity.</p>
   </footer>
-
+  
+  <div id="cursor-tooltip">Click to view ↗</div>
   <script src="js/main.js"></script>
+  
 </body>
 </html>
