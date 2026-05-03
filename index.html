@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Your Name | Portfolio</title>
+  <title>Krystal Camille Besana | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/animations.css" />
 </head>
@@ -11,70 +14,257 @@
 
   <!-- NAV -->
   <nav id="navbar">
-    <div class="nav-logo">YourName</div>
+    <div class="nav-logo">KB<span class="dot">.</span></div>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
-      <li><a href="#credentials">Credentials</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certificates</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <div class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
   </nav>
 
   <!-- HERO -->
   <section id="hero">
-    <h1>Hi, I'm <span class="highlight">Your Name</span></h1>
-    <p>Computer Engineering Student · Builder · Problem Solver</p>
-    <a href="#projects" class="btn">See My Work</a>
+    <div class="hero-content">
+      <p class="hero-tag">// hello, world</p>
+      <h1>Krystal Camille<br/><span class="highlight">Besana</span></h1>
+      <p class="hero-sub">Backend-first, full-stack curious, and yes — the coffee is mandatory.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn">See My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-decoration">
+      <div class="code-block">
+        <span class="cb-line"><span class="cb-keyword">const</span> <span class="cb-var">krystal</span> = {</span>
+        <span class="cb-line">&nbsp;&nbsp;role: <span class="cb-string">"CpE Student"</span>,</span>
+        <span class="cb-line">&nbsp;&nbsp;focus: <span class="cb-string">"Backend Dev"</span>,</span>
+        <span class="cb-line">&nbsp;&nbsp;fuel: <span class="cb-string">"☕ coffee"</span>,</span>
+        <span class="cb-line">&nbsp;&nbsp;status: <span class="cb-string">"building..."</span></span>
+        <span class="cb-line">}</span>
+      </div>
+    </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about">
+    <div class="section-label">01 / about</div>
     <h2>About Me</h2>
-    <p>Write a short intro about yourself here — who you are, what you're studying, what you're passionate about.</p>
-  </section>
-
-  <!-- CREDENTIALS / EDUCATION -->
-  <section id="credentials">
-    <h2>Credentials</h2>
-    <div class="card">
-      <h3>BS Computer Engineering</h3>
-      <p>Your University Name · 2022 – Present</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm a third-year Computer Engineering student with a passion for backend development — 
+          there's something deeply satisfying about building systems that work the way they're supposed to. 
+          I enjoy the problem-solving process, debugging included.
+        </p>
+        <p>
+          Beyond backend, I'm working toward becoming a full-stack developer because I love seeing 
+          a project come together end to end. I'm also drawn to game development as a creative outlet, 
+          and I'm continuously expanding my technical toolkit as I grow.
+        </p>
+      </div>
+      <div class="about-facts">
+        <div class="fact">
+          <span class="fact-label">Currently</span>
+          <span class="fact-value">3rd Year CpE Student</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Focus</span>
+          <span class="fact-value">Backend Development</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Goal</span>
+          <span class="fact-value">Full-Stack Developer</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Fuel</span>
+          <span class="fact-value">Coffee ☕</span>
+        </div>
+      </div>
     </div>
-    <!-- Add more cards as needed -->
   </section>
 
   <!-- PROJECTS -->
   <section id="projects">
+    <div class="section-label">02 / projects</div>
     <h2>Projects</h2>
     <div class="project-grid">
-      <div class="project-card">
-        <h3>Project Name</h3>
-        <p>Short description of what it does and what tech you used.</p>
-        <a href="#">View Project</a>
+
+      <div class="project-card featured">
+        <div class="project-header">
+          <div class="project-status in-progress">● In Progress</div>
+          <div class="project-platform">Web + Mobile</div>
+        </div>
+        <h3>Veterinary Clinic Management System</h3>
+        <p>
+          A web and mobile clinic management system designed to streamline operations for 
+          veterinary practices. Features include pet and owner record management, appointment 
+          booking with notifications, billing tracking, and an admin panel for managing 
+          services and pricing.
+        </p>
+        <div class="tech-stack">
+          <span class="tech-tag">Django</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">Flutter</span>
+          <span class="tech-tag">Python</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/krys006" target="_blank" class="project-link">GitHub ↗</a>
+        </div>
       </div>
-      <!-- Repeat for each project -->
+
+      <!-- Placeholder for future projects -->
+      <div class="project-card placeholder">
+        <div class="project-status coming-soon">○ Coming Soon</div>
+        <h3>Next Project</h3>
+        <p>Something is always in the works. Check back soon.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">03 / skills</div>
+    <h2>Skills & Tech Stack</h2>
+    <div class="skills-grid">
+
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Java</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4>Frameworks & Tools</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">Django</span>
+          <span class="skill-tag">Flutter</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">Git</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4>Currently Learning</h4>
+        <div class="skill-tags">
+          <span class="skill-tag learning">Full-Stack Dev</span>
+          <span class="skill-tag learning">More Backend Frameworks</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4>Interests</h4>
+        <div class="skill-tags">
+          <span class="skill-tag interest">Backend Development</span>
+          <span class="skill-tag interest">Game Development</span>
+          <span class="skill-tag interest">System Design</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-label">04 / education</div>
+    <h2>Education</h2>
+    <div class="edu-card">
+      <div class="edu-left">
+        <h3>Bachelor of Science in Computer Engineering</h3>
+        <p class="edu-school">Marinduque State University</p>
+        <p class="edu-year">3rd Year · 2022 – Present</p>
+      </div>
+      <div class="edu-right">
+        <span class="edu-badge">In Progress</span>
+      </div>
     </div>
   </section>
 
   <!-- CERTIFICATIONS -->
   <section id="certifications">
-    <h2>Certifications</h2>
-    <ul class="cert-list">
-      <li>Certification Name — Issuing Body · Year</li>
-      <!-- Add more -->
-    </ul>
+    <div class="section-label">05 / certificates</div>
+    <h2>Certificates & Training</h2>
+    <p class="section-note">Webinars and professional development events I've participated in.</p>
+
+    <div class="cert-list">
+
+      <div class="cert-card">
+        <div class="cert-icon">◈</div>
+        <div class="cert-content">
+          <h4>"Blockchain is not just Crypto"</h4>
+          <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP) & ICpEP-SE</p>
+          <p class="cert-detail">In collaboration with ICpEP-KSA and ICpEP-Singapore Chapters</p>
+          <span class="cert-type">International Online Webinar</span>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">◈</div>
+        <div class="cert-content">
+          <h4>"Enterprise Cybersecurity Resilience: Harnessing Segmented Networks and Multi-layered Defense"</h4>
+          <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP), Qatar Chapter</p>
+          <p class="cert-detail">Theme: Empowering Computer Engineers & IT Professionals in Qatar through Innovation, Learning, and Community</p>
+          <span class="cert-type">2nd Webinar Session</span>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">◈</div>
+        <div class="cert-content">
+          <h4>"Next-Gen Computer Engineers: Empowering Future Innovators Through the Digital Economy and ICT Development Plan"</h4>
+          <p class="cert-org">Institute of Computer Engineers of the Philippines (ICpEP) & ICpEP-SE</p>
+          <p class="cert-detail">In collaboration with ICpEP-KSA and ICpEP-Singapore Chapters</p>
+          <span class="cert-type">International Online Webinar</span>
+        </div>
+      </div>
+
+    </div>
   </section>
 
   <!-- CONTACT -->
   <section id="contact">
+    <div class="section-label">06 / contact</div>
     <h2>Get In Touch</h2>
-    <p>Email: <a href="mailto:you@email.com">you@email.com</a></p>
-    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+    <p class="contact-intro">
+      Whether it's an opportunity, a collaboration, or just a chat about tech — 
+      my inbox is open.
+    </p>
+    <div class="contact-links">
+      <a href="https://github.com/krys006" target="_blank" class="contact-card">
+        <span class="contact-icon">⌥</span>
+        <div>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/krys006</span>
+        </div>
+      </a>
+      <a href="https://www.linkedin.com/in/besana-krystal-camille-6150603b7/" target="_blank" class="contact-card">
+        <span class="contact-icon">◎</span>
+        <div>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">Krystal Camille Besana</span>
+        </div>
+      </a>
+      <a href="https://www.facebook.com/krystal.camille.besana" target="_blank" class="contact-card">
+        <span class="contact-icon">◉</span>
+        <div>
+          <span class="contact-label">Facebook</span>
+          <span class="contact-value">Krystal Camille Besana</span>
+        </div>
+      </a>
+    </div>
   </section>
 
   <footer>
-    <p>© 2026 Your Name</p>
+    <p>Built by Krystal Camille Besana <span class="dot">·</span> 2026</p>
+    <p class="footer-sub">Fueled by coffee. Powered by curiosity.</p>
   </footer>
 
   <script src="js/main.js"></script>
