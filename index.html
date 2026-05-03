@@ -239,14 +239,25 @@
 </div>
 
   <!-- CONTACT -->
-  <section id="contact">
-    <div class="section-label">06 / contact</div>
-    <h2>Get In Touch</h2>
-    <p class="contact-intro">
-      Whether it's an opportunity, a collaboration, or just a chat about tech — 
-      my inbox is open.
-    </p>
+<section id="contact">
+  <div class="section-label">06 / contact</div>
+  <h2>Get In Touch</h2>
+  <p class="contact-intro">
+    Whether it's an opportunity, a collaboration, or just a chat about tech — 
+    my inbox is open.
+  </p>
+
+  <div class="contact-grid">
+
+    <!-- LEFT: contact links -->
     <div class="contact-links">
+      <a href="mailto:krysbesana@gmail.com" class="contact-card">
+        <span class="contact-icon">✉</span>
+        <div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">krysbesana@gmail.com</span>
+        </div>
+      </a>
       <a href="https://github.com/krys006" target="_blank" class="contact-card">
         <span class="contact-icon">⌥</span>
         <div>
@@ -269,7 +280,30 @@
         </div>
       </a>
     </div>
-  </section>
+
+    <!-- RIGHT: contact form -->
+    <form class="contact-form" action="https://formspree.io/f/xkoyolrg" method="POST">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+      </div>
+      <button type="submit" class="btn form-submit">Send Message ↗</button>
+    </form>
+
+  </div>
+</section>
 
   <footer>
     <p>Built by Krystal Camille Besana <span class="dot">·</span> 2026</p>
