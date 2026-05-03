@@ -1,0 +1,115 @@
+/* ---- RESET & BASE ---- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f0f0f;
+  color: #e0e0e0;
+  line-height: 1.7;
+}
+
+/* ---- NAV ---- */
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  background: #0f0f0fff;
+  z-index: 100;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #00ffe7; /* your accent color */
+}
+
+/* ---- SECTIONS ---- */
+section {
+  padding: 80px 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h1 { font-size: 3rem; margin-bottom: 1rem; }
+h2 { font-size: 2rem; margin-bottom: 2rem; border-bottom: 2px solid #00ffe7; padding-bottom: 0.5rem; }
+h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+
+.highlight { color: #00ffe7; }
+
+/* ---- HERO ---- */
+#hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 100%;
+  padding: 0 4rem;
+}
+
+/* ---- BUTTON ---- */
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+  border: 2px solid #00ffe7;
+  color: #00ffe7;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #00ffe7;
+  color: #0f0f0f;
+}
+
+/* ---- CARDS ---- */
+.card, .project-card {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #00ffe7;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ---- CERTS ---- */
+.cert-list {
+  list-style: none;
+  padding: 0;
+}
+
+.cert-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: #555;
+}
